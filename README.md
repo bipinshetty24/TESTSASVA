@@ -1,2 +1,2 @@
 # TESTSASVA
-sample repo for sasva automation
+This is a test dummy repo used for automation purpose
